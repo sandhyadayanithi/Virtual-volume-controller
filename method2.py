@@ -39,7 +39,7 @@ while True:
       thumb_y=int(thumb_tip.y*frame_height)
       cv.circle(frame,(thumb_x,thumb_y),15,(0, 0, 255))
 
-      if index_tip.y<thumb_tip.y: #lower the y coordinate higher the point on screen
+      if index_tip.y<thumb_tip.y: # lower the y coordinate higher the point on screen
         py.press('volumeup')
       elif index_tip.y>thumb_tip.y:
         py.press('volumedown')
